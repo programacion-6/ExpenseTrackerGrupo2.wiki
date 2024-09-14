@@ -48,3 +48,9 @@ Durante el ciclo de desarrollo se utilizan varios tipos de ramas:
 **GIT FLOW APP**
 
 ![image](https://github.com/user-attachments/assets/da4a6411-381a-4e34-99fc-1e33f26f7e3c)
+
+
+***
+
+**LINKS**
+- [Metodologia](https://docs.google.com/document/d/10qlJdG6Cl6jkuuCy3UOTq9M3eFkJzDfJ7K8IH_a32wg/edit?usp=sharing)
