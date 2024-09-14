@@ -30,11 +30,15 @@ En cuanto a la política de ramas en el desarrollo del proyecto:
 
 
 Las ramas principales son:
+
 **Main:** Contiene el código de producción y se fusiona con el código de desarrollo a través de releases.
+
 **Develop:** Contiene código de preproducción y recibe las integraciones de las features cuando están completadas.
 
 Durante el ciclo de desarrollo se utilizan varios tipos de ramas:
+
 **Feature:** Para cada tarea se crea una nueva rama que parte de develop.
+
 **Hotfix:** Rama para corregir incidencias críticas en producción, parte de main.
 
 
