@@ -20,18 +20,19 @@ TBD
  
 En cuanto a la política de ramas en el desarrollo del proyecto:
 
-**Main:** Es la rama principal del proyecto y contiene el código de producción. Nunca se trabaja directamente en esta rama, excepto para hotfixes (correcciones urgentes).
+**Main:** Es la rama principal del proyecto y contiene el código de producción. Nunca se trabaja directamente en esta rama, excepto para hotfixes (correcciones urgentes).`
 
 **Develop:** Es la rama de desarrollo principal. Tampoco se trabaja directamente en ella. Todas las ramas de feature se crean a partir de esta rama. 
 
 **Feature:** Son ramas donde se trabaja normalmente en las nuevas características. Se crean a partir de la rama develop.
 
-**Hotfix:** Se usan para corregir errores críticos en la producción. Se crean desde main y se fusionan tanto con main como con develop para implementar el hotfix en producción y mantenerlo disponible para nuevos desarrollos. 
+**Hotfix:** Se usan para corregir errores críticos en la producción. Se crean desde main y se fusionan tanto con main como con develop para implementar el hotfix en producción y mantenerlo disponible para nuevos desarrollos.
 
+***
 
 Las ramas principales son:
 
-**Main:** Contiene el código de producción y se fusiona con el código de desarrollo a través de releases.
+**Main:** Contiene el código de producción y se fusiona con el código de desarrollo a través de Develop.
 
 **Develop:** Contiene código de preproducción y recibe las integraciones de las features cuando están completadas.
 
@@ -41,6 +42,7 @@ Durante el ciclo de desarrollo se utilizan varios tipos de ramas:
 
 **Hotfix:** Rama para corregir incidencias críticas en producción, parte de main.
 
+***
 
 **GIT FLOW APP**
 
