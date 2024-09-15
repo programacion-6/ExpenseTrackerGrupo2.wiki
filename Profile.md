@@ -65,5 +65,18 @@ The purpose of this project is to develop a RESTful Expense Tracker API using AS
     5. **Currency Conversion (Optional):**  
        If the user adds expenses in a different currency, the system can convert it to the user's preferred currency.
 ***
-**LINKS**
-[PRD](https://jalafoundation-my.sharepoint.com/:w:/g/personal/alex_paca_fundacion-jala_org/EeeYk1R1rBJOjKes-50RcMwBjdA-hFroiDJDDJ-qqA_1Gw?e=YamnNa)
+### Nonfunctional Features
+
+1. **Performance:**
+    - The API should handle multiple users and requests efficiently.
+
+2. **Security:**
+    - Use JWT for secure user authentication (or the security method chosen when selecting the authentication method).
+    - Protect sensitive data such as passwords and financial information.
+
+3. **Data Persistence:**
+    - Use Entity Framework Core for database management.
+    - Store users, expenses, incomes, and categories in a relational database.
+
+4. **Documentation:**
+    - Use Swagger for auto-generated API documentation.
