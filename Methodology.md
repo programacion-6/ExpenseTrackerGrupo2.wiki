@@ -1,18 +1,33 @@
 ### Roles
 
-TBD
+Lead - José Luis Terán
+
+DevOps - Salet Gutierrez
+
+Developers: 
+- Gabriela Garcia
+- Salet Gutierrez
+- Alex Paca
+- José Luis Terán
 
 ***
 
 ### DOR
 
-TBD
+- Each US must have its unique ID.
+- Each US must have its descriptive and short or summarized title.
+- Each US must have its acceptance criteria.
+- US must have functionality.
+- Approval of the whole team.
 
 ***
 
 ### DOD
 
-TBD
+- User Stories must not have any associated bugs.
+- User Stories must be approved by two reviewers.
+- Each U.S. related to an endpoint should be documented by the developer working on.
+- Unit tests?? TBD
 
 ***
 
