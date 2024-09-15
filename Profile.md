@@ -66,4 +66,4 @@ The purpose of this project is to develop a RESTful Expense Tracker API using AS
        If the user adds expenses in a different currency, the system can convert it to the user's preferred currency.
 ***
 **LINKS**
-[PRD](https://jalafoundation-my.sharepoint.com/personal/alex_paca_fundacion-jala_org/_layouts/15/doc.aspx?sourcedoc={549398e7-ac75-4e12-8ca7-acfb9d1170cc}&action=edit)
+[PRD](https://jalafoundation-my.sharepoint.com/:w:/g/personal/alex_paca_fundacion-jala_org/EeeYk1R1rBJOjKes-50RcMwBjdA-hFroiDJDDJ-qqA_1Gw?e=YamnNa)
