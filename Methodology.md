@@ -27,7 +27,7 @@
 - User Stories must not have any associated bugs.
 - User Stories must be approved by two reviewers.
 - Each U.S. related to an endpoint should be documented by the developer working on.
-- Unit tests?? (Ask the Trainer) TBD
+- Unit tests?? **(Ask the Trainer) **TBD
 
 ***
 
@@ -35,18 +35,19 @@
 
 Regarding the branch policy in the development of the project:
 
-**Main:** This is the main branch of the project and contains the production code. Work is never done directly on this branch, except for hotfixes **(urgent fixes)**.
+* **Main:** This is the main branch of the project and contains the production code. Work is never done directly on this branch, except for hotfixes **(urgent fixes)**.
 
-**Develop:** This is the main development branch. Work is also not done directly on it. All feature branches are created from this branch.
+* **Develop:** This is the main development branch. Work is also not done directly on it. All feature branches are created from this branch.
 
-**Feature:** These are branches where new features are normally developed. They are created from the develop branch. 
+* **Feature:** These are branches where new features are normally developed. They are created from the develop branch. 
 
-* Each feature branch should be named with the corresponding **card ID** and **title**, e.g., 
-> feature/ID-01/card-title.
+   *  Each feature branch should be named with the corresponding **card ID** and **title**, e.g., 
 
-**Hotfix:** These branches are used to fix critical errors in production. They are created from the main branch and merged into both the main and develop branches to apply the hotfix in production and keep it available for future developments. 
-* For example: 
-> hotfix/ID-01/card-title.
+      > feature/ID-01/card-title.
+
+* **Hotfix:** These branches are used to fix critical errors in production. They are created from the main branch and merged into both the main and develop branches to apply the hotfix in production and keep it available for future developments. 
+   * For example: 
+     > hotfix/ID-01/card-title.
 
 ***
 
@@ -65,12 +66,13 @@ During the development cycle, several types of branches are used:
 <br>
 
 **Reference**  
-After the category, there should be a "/" followed by the issue/ticket reference you're working on. If there is no reference, simply add `no-ref`.
+After the category, there should be a **"/"** followed by the issue/ticket reference you're working on. If there is no reference, simply add `no-ref`.
 
 
 **Description**  
-After the reference, there should be another "/" followed by a description summarizing the purpose of this specific branch. This description should be brief and use both uppercase and lowercase letters.
+After the reference, there should be another **"/"** followed by a description summarizing the purpose of this specific branch. This description should be brief and use both uppercase and lowercase letters.
 
+<br>
 
 By default, you can use the title of the issue/ticket you're working on. Just replace any special characters with "-".
 
