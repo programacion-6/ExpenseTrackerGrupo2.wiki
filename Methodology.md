@@ -205,6 +205,3 @@ Each PR opened should have a short description or answer the following questions
 
 
 ***
-
-**LINKS**
-- [Metodologia](https://docs.google.com/document/d/10qlJdG6Cl6jkuuCy3UOTq9M3eFkJzDfJ7K8IH_a32wg/edit?usp=sharing)
