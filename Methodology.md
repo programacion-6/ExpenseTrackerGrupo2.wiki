@@ -163,7 +163,7 @@ Each PR opened should have a short description or answer the following questions
 > 2. US - ID
 > 3. What?
 > 4. Why?
-> 5. Who?
+> 5. How?
 
 * **(Optional) Notes:** Comments that should be taken into account during code reviews regarding the pull request.
 
@@ -171,7 +171,7 @@ Each PR opened should have a short description or answer the following questions
 
 * **Code Reviews:** Mention the code reviewers assigned to the pull request; at least one to two code reviewers must be assigned, and the pull request must be approved.
 
-* **Label:** Mention through a label whether it is a chore, revert, feature, hotfix, or doc.
+* **Label:** Mention through a label whether it is a chore, revert, feature, hotfix, or documentation.
 
 
 ***
