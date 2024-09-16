@@ -160,11 +160,10 @@ The name of the pull request should be the same as the associated card on the bo
 Each PR opened should have a short description or answer the following questions:
 
 > 1. Trello Link
-
-     + US - ID
-> 3. What?
-> 4. Why?
-> 5. How?
+> 1.2 US - ID
+> 3. What did I do?
+> 4. Why did I do this?
+> 5. How did I do it?
 
 * **(Optional) Notes:** Comments that should be taken into account during code reviews regarding the pull request.
 
