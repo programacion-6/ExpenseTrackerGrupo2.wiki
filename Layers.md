@@ -1,5 +1,4 @@
 
-```
 # Expense Tracker API Documentation
 
 ## User Endpoints
@@ -187,4 +186,3 @@
    - `Deadline`: date  
    - `CurrentAmount`: decimal  
    - `CreatedAt`: datetime
-```
